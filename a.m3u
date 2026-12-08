@@ -1,0 +1,129 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Armenia1.am@Sattelite",Armenia 1 Sattelite (1080p)
+https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
+
+#EXTINF:-1 tvg-id="PublicDirect.a4e711feeaae6c78b06460eb" group-title="Adultos" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/45698fbc3e27.png",Playboy
+http://190.108.83.69:8000/play/a02p/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.942f65e48445596971fc7249" group-title="Adultos" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/eb4a659dba75.png",Venus
+http://158.172.217.18:8000/play/a0nd/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.611041b791c77e57b0831623" group-title="Adultos" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/brand_brazzers.png",Brazzers TV
+http://200.115.120.1:8000/play/ca98/index.m3u8
+
+
+#EXTINF:-1 tvg-id="PublicDirect.cb15627abb48f22217500563" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png",ESPN
+http://181.78.8.199:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.815fbeb4ed050a21a53444ed" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png",ESPN
+http://181.224.200.5:2277/play/aa07/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.12644c1ea4d4abcc32706d76" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png",ESPN
+http://38.134.250.110:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.d6cca6d4aa23a69d50439c22" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c5f053da5123.png",ESPN 2
+http://181.224.200.5:2277/play/a02c/index.m3u8
+#EXTINF:-1 tvg-id="IPTVOrg.ESPN2.us-HD" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-2.png" tvg-name="ESPN 2 (United States) HD (720p)" group-title="Deportes",ESPN 2 EE. UU.
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.b012cef742d548680a5d702f" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-3.png",ESPN 3
+http://38.134.250.110:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.b20da956a2c6d668c329f1b7" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png",ESPN 4
+http://181.78.14.26:4000/play/a0d2/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.68696bca1787ea6c42d08166" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6
+http://45.171.64.30:6060/play/a05n/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.88d47183663dc09dcf151949" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6
+http://181.78.106.127:5000/play/a0rq/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.ff00193f7498f277c98a9a56" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" group-title="Deportes",ESPN 6
+http://168.196.127.137:6001/play/a092/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.11ec3e5f7504067ab1ffdd8b" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6
+http://181.119.177.253:8000/play/a0cn/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.1fff9caea3983eb723fefd11" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6
+http://181.78.197.59:8000/play/a08c/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.d3559ff15bb1becec77a851e" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6
+http://187.245.231.226:8000/play/a0tm/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.200b6a8c8b13286206245c7d" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png",ESPN 6 4k
+http://138.59.177.78:9999/play/a0n6/index.m3u8
+#EXTINF:-1 tvg-id="PublicDirect.e909c3249ae9d6531e728bb8" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png",ESPN 7
+http://177.234.218.66:8084/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6.co@Direct181" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png" tvg-name="ESPN 6" tvg-country="CO" group-title="Deportes",ESPN 7
+http://181.78.12.119:16123/play/ch20/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.93197bdea9346ed6" tvg-name="@DIG - ANIMAL PLANET HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/13eaac796ca0.png" x-vibem3u-block="nuevas",@DIG - ANIMAL PLANET HD
+#EXTINF:-1 tvg-id="Nuevo.36eca7d2ee2d0736" tvg-name="@DIG - ESPN 2 HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-2.png" x-vibem3u-block="nuevas",@DIG - ESPN 2 HD
+http://181.78.14.26:4000/play/a02p/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.3a098b01a3329836" tvg-name="@DIG - ESPN 3 HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-3.png" x-vibem3u-block="nuevas",@DIG - ESPN 3 HD
+http://181.78.14.26:4000/play/a02q/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.c1e385ec348ccd5d" tvg-name="@DIG - ESPN 6 HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" x-vibem3u-block="nuevas",@DIG - ESPN 6 HD
+http://181.78.14.26:4000/play/a03y/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.9efa212f794372cc" tvg-name="@DIG - ESPN HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png" x-vibem3u-block="nuevas",@DIG - ESPN HD
+http://181.78.14.26:4000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.d500202e84c69d37" tvg-name="@DIG - ID DISCOVERY HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5068e99dfdd8.png" x-vibem3u-block="nuevas",@DIG - ID DISCOVERY HD
+#EXTINF:-1 tvg-id="Nuevo.de1b9c6498e4ed2d" tvg-name="ESPN 1 NUEVO" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png" x-vibem3u-block="nuevas",ESPN 1 NUEVO
+http://181.78.8.199:8000/play/a0k9/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.96b43251fbbb4641" tvg-name="ESPN 1 SUR" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png" x-vibem3u-block="nuevas",ESPN 1 SUR
+http://181.78.106.127:5000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.ada7784c55317338" tvg-name="ESPN 1>TLVVD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png" x-vibem3u-block="nuevas",ESPN 1>TLVVD
+http://200.7.99.59:8000/play/a0rd/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.b9ff7cc0774ed060" tvg-name="ESPN 2>TLVVD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-2.png" x-vibem3u-block="nuevas",ESPN 2>TLVVD
+http://200.7.99.59:8000/play/a0re/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.04859e77100c9b6a" tvg-name="ESPN 4HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png" x-vibem3u-block="nuevas",ESPN 4HD
+http://181.224.200.5:2277/play/a02o/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.e659c9b8d79c9d30" tvg-name="ESPN 4HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png" x-vibem3u-block="nuevas",ESPN 4HD
+http://181.78.8.199:8000/play/a09b/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.65ae2f5cda238689" tvg-name="ESPN 4HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png" x-vibem3u-block="nuevas",ESPN 4HD
+http://190.108.83.69:8000/play/a04h/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.bb66a416ca9401f1" tvg-name="ESPN 4HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png" x-vibem3u-block="nuevas",ESPN 4HD
+http://190.108.91.206:9050/play/a04h/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.4eb1d5c4b4f50915" tvg-name="ESPN 5HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-5.png" x-vibem3u-block="nuevas",ESPN 5HD
+http://181.224.200.5:2277/play/a02k/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.10f7f5cd934a8d1c" tvg-name="ESPN 5HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-5.png" x-vibem3u-block="nuevas",ESPN 5HD
+http://181.78.8.199:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.41c39214897e1c1c" tvg-name="ESPN 5HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-5.png" x-vibem3u-block="nuevas",ESPN 5HD
+http://190.108.83.69:8000/play/a032/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.387f2f5f479f5bd5" tvg-name="ESPN 5HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-5.png" x-vibem3u-block="nuevas",ESPN 5HD
+http://190.108.91.206:9050/play/a032/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.980a1137c1acdc30" tvg-name="ESPN 6HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" x-vibem3u-block="nuevas",ESPN 6HD
+http://181.224.200.5:2277/play/a02h/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.bb0f26e712274585" tvg-name="ESPN 6HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" x-vibem3u-block="nuevas",ESPN 6HD
+http://181.78.8.199:8000/play/a07g/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.e62ea2458b0db5f7" tvg-name="ESPN 6HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" x-vibem3u-block="nuevas",ESPN 6HD
+http://190.108.83.69:8000/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.af62ae600b79e1a3" tvg-name="ESPN 6HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" x-vibem3u-block="nuevas",ESPN 6HD
+http://190.108.91.206:9050/play/a02w/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.92007e09beefc788" tvg-name="ESPN 7HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png" x-vibem3u-block="nuevas",ESPN 7HD
+http://181.78.8.199:8000/play/a08o/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.c4a8dc71584a053c" tvg-name="ESPN 7HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png" x-vibem3u-block="nuevas",ESPN 7HD
+http://190.108.83.69:8000/play/a049/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.9e21de94050003dc" tvg-name="ESPN 7HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png" x-vibem3u-block="nuevas",ESPN 7HD
+http://190.108.91.206:9050/play/a049/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.b52e1a7f76aa31bc" tvg-name="ESPN_COL" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn.png" x-vibem3u-block="nuevas",ESPN_COL
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.923856529df18aa2" tvg-name="FOX HND" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/fox-channel-lam.png" x-vibem3u-block="nuevas",FOX HND
+http://168.196.127.137:6001/play/a0bp/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.9b2b34d2ec52d7ff" tvg-name="FOX HND" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/fox-channel-lam.png" x-vibem3u-block="nuevas",FOX HND
+http://187.245.231.226:8000/play/a0va/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.b23e2c76acef19d7" tvg-name="FOX SPORT 2-IXP" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/9d01eab7c700.png" x-vibem3u-block="nuevas",FOX SPORT 2-IXP
+http://138.59.177.78:9999/play/a081/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.e145904bb360004c" tvg-name="FRANCE 24 ESP" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/france24.svg" x-vibem3u-block="nuevas",FRANCE 24 ESP
+http://168.196.127.137:6001/play/a0a7/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.752ff8edb5a7c9c0" tvg-name="FRANCE 24 FR" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/france24.svg" x-vibem3u-block="nuevas",FRANCE 24 FR
+http://168.196.127.137:6001/play/a0a5/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.86e3270fb6ff4014" tvg-name="TNT SPORT" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5b54e22449e6.png" x-vibem3u-block="nuevas",TNT SPORT
+http://181.78.106.127:5000/play/ca026/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.9ddea52abcfbc99a" tvg-name="TNT Sports Premiun HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" x-vibem3u-block="nuevas",TNT Sports Premiun HD
+http://190.108.83.69:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.c2fb221ff908d1a5" tvg-name="TNT Sports Premiun HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" x-vibem3u-block="nuevas",TNT Sports Premiun HD
+http://190.108.91.206:9050/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509" tvg-name="TNT Sports Premiun HD" group-title="Nuevas" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" x-vibem3u-block="nuevas",TNT Sports Premiun HD
+http://200.7.99.59:8000/play/a0k9/index.m3u8
+
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="Fox Sports Premium Latam", Fox Sports Premium Latam
+https://razen.futvivosk.com/foxspremiunmx/tracks-v1a1/mono.m3u8?ip=177.236.14.43&token=a0580bec896127fe03e2c67531ee44d323b71399-80-1796754075-1796700075
+
+
+#EXTINF:0,AdultIPTV.net Compilation
+https://fasterwebtv.com/compilation.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ADULTOS - PPV 01" tvg-logo="http://descargas.podzone.net/logos/-XXX-ADULT.png" group-title="XXX",ADULTOS - PPV 01
+http://nousplayer.io/robertogarci4/017261/1156128
+#EXTINF:-1 tvg-id="" tvg-name="ADULTOS - PPV 02" tvg-logo="http://descargas.podzone.net/logos/-XXX-ADULT.png" group-title="XXX",ADULTOS - PPV 02
+http://nousplayer.io/robertogarci4/017261/7130
+#EXTINF:-1 tvg-id="" tvg-name="Fap TV Compilation" tvg-language="English" tvg-logo="https://hotelki.tv/images/fap-tv-compilation.png" group-title="XXX",Fap TV Compilation
+https://tvcdnpotok.com/WMqZFkS-HavKbyVzeazPOQ/34/1794519615/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Live Cams" tvg-language="English" tvg-logo="https://cdn.porngifs.com/img/5626" group-title="XXX",Live Cams
+https://live.adultiptv.net/livecams.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Compilation" tvg-language="English" tvg-logo="https://cdn.porngifs.com/img/32899" group-title="XXX",Compilation
+https://live.adultiptv.net/compilation.m3u8
