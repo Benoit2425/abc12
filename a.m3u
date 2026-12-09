@@ -113,6 +113,16 @@ http://200.7.99.59:8000/play/a0k9/index.m3u8
 
 #EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="Fox Sports Premium Latam", Fox Sports Premium Latam
 https://razen.futvivosk.com/foxspremiunmx/tracks-v1a1/mono.m3u8?ip=177.236.14.43&token=a0580bec896127fe03e2c67531ee44d323b71399-80-1796754075-1796700075
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="espn__", espn__
+https://1.ftlly.com/espn/mono.m3u8?token=26f93f196951a58aeeb27787760c6e2d1c8a186b-39-1796865633-1796847633
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="espn__2", espn__2
+https://8.ftlly.com/espn/mono.m3u8?token=658076892f2650faa7469a1dacee50367598b6dc-70-1796865713-1796847713
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="chile", chile
+https://11.ftlly.com/foxsports/mono.m3u8?token=5b79e63e97c8550f7a239c004225f477f84748f4-9e-1796865713-1796847713
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="espn__3", espn__3
+https://y2fzdgxl.fubo18.com/espn/mono.m3u8?token=ffab702d8798036a510203dcc46adacd44a5bf75-27-1796865806-1796847806
+#EXTINF:-1 tvg-id="Nuevo.30b5a4c5c0569509sdasd" tvg-name="fox_one", fox_one
+https://99.envivos85x.beer/foxone2/mono.m3u8?token=d68ea640cd3b65fbb58860c9c5f2b44428b693fc-99-1796865807-1796847807
 
 
 #EXTINF:0,AdultIPTV.net Compilation
